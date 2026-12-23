@@ -1,0 +1,7 @@
+t=open("topics.txt","w")
+t.write("1.Variables\n2.Data Types\n3.Conditional Statements\n4.Loops\n")
+t.close()
+t=open("topics.txt","r")
+print(t.readline())
+print(t.readline())
+t.close()

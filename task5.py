@@ -1,0 +1,6 @@
+e=open("employees.txt","w")
+e.write("Kumar\nPriya\nDivya\nRamesh\nMeena\n")
+e.close()
+e=open("employees.txt","r")
+print(e.readlines())
+e.close()

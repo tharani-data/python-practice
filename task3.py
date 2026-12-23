@@ -1,0 +1,6 @@
+f=open("book.txt","w")
+f.write("Python is easy to learn\nFile handling is useful\nPractise Python everyday\n")
+f.close()
+f=open("book.txt","r")
+print(f.read())
+f.close()
